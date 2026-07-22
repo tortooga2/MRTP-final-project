@@ -1,4 +1,11 @@
-# MRTP
+# MRTP Final Project - Autonomous Feature Detection
+
+## My Contributions
+This fork extends the original MRTP codebase with autonomous feature detection capabilities. The implementation adds functionality for robots to autonomously identify and respond to features in their environment.
+
+---
+
+# MRTP (Original)
 This repository contains material related to the textbook "Mobile Robotics: Theory and Practice" (aka MRTP -- https://robotics.ucmerced.edu/MRTP).
 If you cite the book, please use the following:
 
